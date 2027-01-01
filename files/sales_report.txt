@@ -1,0 +1,33 @@
+STORE MANAGER - SALES REPORT
+==================================================
+
+Sale ID: 4
+Product: sadra1
+Quantity: 2
+Unit Price: 2000000000.0
+Total Price: 4000000000.0
+Date: 2026-12-31 21:15:39
+--------------------------------------------------
+Sale ID: 3
+Product: sadra1
+Quantity: 1
+Unit Price: 2000000000.0
+Total Price: 2000000000.0
+Date: 2026-12-31 17:37:13
+--------------------------------------------------
+Sale ID: 2
+Product: keybourd
+Quantity: 3
+Unit Price: 850.0
+Total Price: 2550.0
+Date: 2026-12-31 17:18:52
+--------------------------------------------------
+Sale ID: 1
+Product: mouse
+Quantity: 3
+Unit Price: 500.0
+Total Price: 1500.0
+Date: 2026-12-31 13:09:10
+--------------------------------------------------
+
+Total Sales: 6,000,004,050.00
